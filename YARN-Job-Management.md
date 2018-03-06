@@ -18,8 +18,8 @@ You may have many PSTL jobs running on your cluster, as well as other applicatio
 
 ~~~bash
 [bowdch01@msc02-jag-en-001 ~]$ yarn application -appStates RUNNING -appTypes SPARK -list
-18/01/04 23:17:05 INFO impl.TimelineClientImpl: Timeline service address: http://msc02-jag-yrm-001.uat.gdcs.apple.com:8188/ws/v1/timeline/
-18/01/04 23:17:06 INFO client.AHSProxy: Connecting to Application History server at msc02-jag-yrm-001.uat.gdcs.apple.com/10.190.178.98:10200
+18/01/04 23:17:05 INFO impl.TimelineClientImpl: Timeline service address: http://msc02-jag-yrm-001.uat.gdcs.microfocus.com:8188/ws/v1/timeline/
+18/01/04 23:17:06 INFO client.AHSProxy: Connecting to Application History server at msc02-jag-yrm-001.uat.gdcs.microfocus.com/10.190.178.98:10200
 Total number of applications (application-types: [SPARK] and states: [RUNNING]):4
                 Application-Id      Application-Name      Application-Type        User       Queue               State         Final-State         Progress                        Tracking-URL
 application_1514929143019_0007           Spark shell                 SPARK    bowdch01     default             RUNNING           UNDEFINED              10%          http://10.190.178.113:4040
@@ -33,8 +33,8 @@ Once you have successfully launched a PSTL job, there may come a point in time w
 
 ~~~bash
 [bowdch01@msc02-jag-en-001 ~]$ yarn application -kill application_1514929143019_0005
-18/01/04 23:05:32 INFO impl.TimelineClientImpl: Timeline service address: http://msc02-jag-yrm-001.uat.gdcs.apple.com:8188/ws/v1/timeline/
-18/01/04 23:05:32 INFO client.AHSProxy: Connecting to Application History server at msc02-jag-yrm-001.uat.gdcs.apple.com/10.190.178.98:10200
+18/01/04 23:05:32 INFO impl.TimelineClientImpl: Timeline service address: http://msc02-jag-yrm-001.uat.gdcs.microfocus.com:8188/ws/v1/timeline/
+18/01/04 23:05:32 INFO client.AHSProxy: Connecting to Application History server at msc02-jag-yrm-001.uat.gdcs.microfocus.com/10.190.178.98:10200
 Killing application application_1514929143019_0005
 18/01/04 23:05:33 INFO impl.YarnClientImpl: Killed application application_1514929143019_0005
 ~~~
@@ -45,9 +45,9 @@ While your PSTL job is running, you may need to periodically view the job logs t
 
 ~~~bash
 [bowdch01@msc02-jag-en-001 ~]$ yarn logs -applicationId application_1514929143019_0008 -log_files stderr
-18/01/04 23:25:22 INFO impl.TimelineClientImpl: Timeline service address: http://msc02-jag-yrm-001.uat.gdcs.apple.com:8188/ws/v1/timeline/
-18/01/04 23:25:23 INFO client.AHSProxy: Connecting to Application History server at msc02-jag-yrm-001.uat.gdcs.apple.com/10.190.178.98:10200
-Container: container_e52_1514929143019_0008_01_000001 on msc02-jag-dn-015.uat.gdcs.apple.com:45454
+18/01/04 23:25:22 INFO impl.TimelineClientImpl: Timeline service address: http://msc02-jag-yrm-001.uat.gdcs.microfocus.com:8188/ws/v1/timeline/
+18/01/04 23:25:23 INFO client.AHSProxy: Connecting to Application History server at msc02-jag-yrm-001.uat.gdcs.microfocus.com/10.190.178.98:10200
+Container: container_e52_1514929143019_0008_01_000001 on msc02-jag-dn-015.uat.gdcs.microfocus.com:45454
 ==================================================================================================
 LogType:stderr
 Log Upload Time:Thu Jan 04 23:25:24 +0000 2018
