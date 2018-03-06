@@ -36,48 +36,7 @@ brew install rpm
 </servers>
 ~~~
 
-~~~xml
-<profiles>
-  <profile>
-    <id>artifactory</id>
-    <repositories>
-      <repository>
-        <snapshots>
-          <enabled>false</enabled>
-        </snapshots>
-        <id>central</id>
-        <name>libs-release</name>
-        <url>https://artifacts.apple.com/libs-release</url>
-      </repository>
-      <repository>
-        <snapshots />
-        <id>snapshots</id>
-        <name>libs-snapshot</name>
-        <url>https://artifacts.apple.com/libs-snapshot</url>
-      </repository>
-    </repositories>
-    <pluginRepositories>
-      <pluginRepository>
-        <snapshots>
-          <enabled>false</enabled>
-        </snapshots>
-        <id>central</id>
-        <name>plugins-release</name>
-        <url>https://artifacts.apple.com/plugins-release</url>
-      </pluginRepository>
-      <pluginRepository>
-        <snapshots />
-        <id>snapshots</id>
-        <name>plugins-release</name>
-        <url>https://artifacts.apple.com/plugins-release</url>
-      </pluginRepository>
-    </pluginRepositories>
-  </profile>
-</profiles>
-<activeProfiles>
-  <activeProfile>artifactory</activeProfile>
-</activeProfiles>
-~~~
+
 
 ## RPM
 
