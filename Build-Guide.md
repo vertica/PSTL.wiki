@@ -20,7 +20,6 @@ brew install maven
 brew install rpm
 ~~~
 
-Once these dependencies are installed on your system, you will also need to configure your maven settings with Apple's Artifactory repositories. If you are not familiar with Maven, please read the [Maven Settings Reference][mvn-settings].
 
 ~~~xml
 <servers>
