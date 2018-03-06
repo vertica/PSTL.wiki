@@ -44,4 +44,4 @@ SELECT from_avro(bytesCol, map('schema.uri', 'hdfs:///path/to/schemas/product.av
 [apache-spark]: http://spark.apache.org/
 [apache-spark-sql-functions]: https://spark.apache.org/docs/latest/api/java/org/apache/spark/sql/functions.html
 
-[feature-request]: https://github.com/GDCS-DCI/PSTL/issues/new?labels=feature-request
+[feature-request]: https://github.com/vertica/PSTL/issues/new?labels=feature-request
