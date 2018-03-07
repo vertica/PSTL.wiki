@@ -11,3 +11,4 @@ Welcome to the PSTL wiki!
 * [Spark on YARN](Spark-on-Yarn)
 * [YARN Job Management](YARN-Job-Management)
 * [SQL Functions](SQL-Functions)
+* [service-loaders](service-loaders)
