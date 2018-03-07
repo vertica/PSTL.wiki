@@ -4,6 +4,6 @@ Welcome to the PSTL wiki!
 * [Install Guide](Install-Guide)
 * [Configuration Guide](Configuration-Guide)
 * [Getting Started](Getting-Started)
-* [How It Works](How-It-Works)
 * [Sources](Sources)
 * [Sinks](Sinks)
+* [How It Works](How-It-Works)
