@@ -13,5 +13,5 @@ Welcome to the PSTL wiki!
 * [SQL Functions](SQL-Functions)
 * [Service Loaders](service-loaders)
 * [Metrics](Metrics)
-     [Metric Glossary](Metric-Glossary)
+     *[Metric Glossary](Metric-Glossary)
 * [Maven Plugin](Maven-Plugin)
