@@ -17,7 +17,7 @@ TODO: Spark
 Installing the PSTL RPM is as simple as any other RPM installation:
 
 ~~~bash
-Chriss-MacBook-Pro-4:~ cbowden$ docker run -v ~/docker_mount:/mnt/PSTL -it centos:centos7
+MacBook-Pro-4:~ $ docker run -v ~/docker_mount:/mnt/PSTL -it centos:centos7
 [root@201e22e36ddf /]$ ls /mnt/PSTL/
 pstl-assembly-rpm_2.11-1.0.0.rpm
 [root@201e22e36ddf /]$ rpm -ivh /mnt/PSTL/pstl-assembly-rpm_2.11-1.0.0.rpm 
