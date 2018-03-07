@@ -10,3 +10,4 @@ Welcome to the PSTL wiki!
 * [Transforms](Transforms)
 * [Spark on YARN](Spark-on-Yarn)
 * [YARN Job Management](YARN-Job-Management)
+* [SQL Functions](SQL-Functions)
