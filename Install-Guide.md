@@ -51,7 +51,7 @@ Once you have installed the RPM, please consult the [Post Install Configuration]
 Installing the PSTL Tarball is as simple as any other Tarball installation:
 
 ~~~bash
-Chriss-MacBook-Pro-4:~ cbowden$ docker run -v ~/docker_mount:/mnt/PSTL -it centos:centos7
+MacBook-Pro-4:~ $ docker run -v ~/docker_mount:/mnt/PSTL -it centos:centos7
 [root@f6de2096f213 /]$ mkdir -p /usr/share/pstl
 [root@f6de2096f213 /]$ tar zxvf /mnt/PSTL/pstl-assembly_2.11-1.0.0.tar.gz -C /usr/share/pstl
 ~~~
