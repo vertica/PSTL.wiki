@@ -1,6 +1,6 @@
 Thanks for taking the time to contribute! 
 
-In order to start your first contribution, we request you to sign the CLA document provided in the following and send back the signed document to bigdatainfo@microfocus.com
+In order to start your first contribution, we request you to sign the CLA document provided in the following link and send back the signed document to bigdatainfo@microfocus.com
 
 
 
