@@ -6,6 +6,6 @@ In order to start your first contribution, we request you to sign the CLA docume
 
 Once the CLA is approved, we will add you to our team and post that, you can start your first contribution.
 
-As we are in the initial stage, we have some limitation to push modified code to our repository, in order to sort this out, we request you to share your modified code with us via above email address and add it to our repo post validation. Eventually, this will be automated soon. 
+As we are in the initial stage, we have some limitation to push modified code to our repository, in order to sort this out, we request you to share your modified code with us via above email address and we will add it to our repo post validation. Eventually, this will be automated soon. 
 
 Thanks for your patient and contribution.
