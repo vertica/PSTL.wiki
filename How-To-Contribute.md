@@ -8,4 +8,4 @@ As we are in the initial stage, we have some limitation to push modified code to
 
 Thanks for your patient and contribution.
 
-[1] : https://github.com/vertica/PSTL/blob/master/EntIT_CCLA%202018%20-%20PSTL%20vF.pdf
+[1]: https://github.com/vertica/PSTL/blob/master/EntIT_CCLA%202018%20-%20PSTL%20vF.pdf
