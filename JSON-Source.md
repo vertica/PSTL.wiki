@@ -326,6 +326,6 @@ Note the example JSON object spans multiple lines, rather than the [JSON lines][
 {"key":"value"}
 ~~~
 
-[file-source]: https://github.pie.apple.com/GDCS-DCI/PSTL/wiki/File-Source
+[file-source]: https://github.com/vertica/PSTL/wiki/File-Source
 [spark-compression-codec]: https://github.com/apache/spark/blob/master/core/src/main/scala/org/apache/spark/io/CompressionCodec.scala
 [json-lines]: http://jsonlines.org/
