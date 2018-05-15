@@ -1,5 +1,5 @@
 ## Options
-The CSV source is a specific subset of the of the [File Source](https://github.pie.apple.com/GDCS-DCI/PSTL/wiki/File-Source). A library of CSV options to work with Apache Spark,  Spark SQL and DataFrames. As always, the `path` option of the file source must be configured. Please review the [File Source](https://github.pie.apple.com/GDCS-DCI/PSTL/wiki/File-Source) if you are not already familiar with it.
+The CSV source is a specific subset of the of the [File Source](https://github.com/vertica/PSTL/wiki/File-Source). A library of CSV options to work with Apache Spark,  Spark SQL and DataFrames. As always, the `path` option of the file source must be configured. Please review the [File Source](https://github.com/vertica/PSTL/wiki/File-Source) if you are not already familiar with it.
 
 ### delimiter
 When a program stores a lot of data, it may use delimiters to separate the data values from each other. A delimiter is one or more characters that is used to separate text strings. The most common delimiters are commas (,), quotes(",'), braces ({}), slashes (/\) or pipes (|).
